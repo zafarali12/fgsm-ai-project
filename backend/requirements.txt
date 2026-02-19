@@ -1,0 +1,11 @@
+fastapi           # Modern Python web framework for building REST APIs
+
+uvicorn           # ASGI server used to run FastAPI applications
+
+torch             # PyTorch library for deep learning and tensor computations
+
+torchvision       # PyTorch extension for image datasets, transforms, and pretrained models
+
+pillow            # Image processing library (open, resize, convert, save images)
+
+python-multipart  # Handles form-data and file uploads in FastAPI (multipart/form-data)
